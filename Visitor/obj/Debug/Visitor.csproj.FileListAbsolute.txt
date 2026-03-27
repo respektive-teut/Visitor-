@@ -1,0 +1,10 @@
+D:\колледж\КПЗ\Visitor\Visitor\bin\Debug\Visitor.exe.config
+D:\колледж\КПЗ\Visitor\Visitor\bin\Debug\Visitor.exe
+D:\колледж\КПЗ\Visitor\Visitor\bin\Debug\Visitor.pdb
+D:\колледж\КПЗ\Visitor\Visitor\obj\Debug\Visitor.csproj.AssemblyReference.cache
+D:\колледж\КПЗ\Visitor\Visitor\obj\Debug\Visitor.Form1.resources
+D:\колледж\КПЗ\Visitor\Visitor\obj\Debug\Visitor.Properties.Resources.resources
+D:\колледж\КПЗ\Visitor\Visitor\obj\Debug\Visitor.csproj.GenerateResource.cache
+D:\колледж\КПЗ\Visitor\Visitor\obj\Debug\Visitor.csproj.CoreCompileInputs.cache
+D:\колледж\КПЗ\Visitor\Visitor\obj\Debug\Visitor.exe
+D:\колледж\КПЗ\Visitor\Visitor\obj\Debug\Visitor.pdb
